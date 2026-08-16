@@ -16,7 +16,7 @@ Or run the included installer:
 ```bash
 git clone https://github.com/mpweaver/memory-widget
 cd memory-widget
-./install.sh
+bash install.sh
 ```
 
 The widget uses a Nerd Font memory glyph. Omarchy includes a compatible font by default.
