@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "user.memory",
+  "name": "Memory Usage",
+  "version": "1.0.0",
+  "author": "Mark Weaver",
+  "description": "Shows current physical memory usage in the Omarchy bar",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "Memory.qml"
+  },
+  "barWidget": {
+    "displayName": "Memory Usage",
+    "description": "Physical memory currently used, with total memory in a tooltip",
+    "category": "System",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
